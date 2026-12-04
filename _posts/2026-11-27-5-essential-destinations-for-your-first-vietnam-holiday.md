@@ -19,11 +19,12 @@ To understand the country's deeper history, visit the Temple of Literature, Viet
 
 ## 2. Lan Ha Bay: Cruise a Quieter Limestone Seascape
 
-Tucked just south of famous Ha Long Bay and wrapping around Cat Ba Island, Lan Ha Bay delivers the same dramatic seascape, featuring hundreds of jungle-clad limestone pillars rising from emerald waters, without the heavy boat traffic. 
+Tucked just south of famous Ha Long Bay and wrapping around Cat Ba Island, [Lan Ha Bay](https://dragonflytravel.github.io/lan-ha-bay-travel-guide/) delivers the same dramatic seascape, featuring hundreds of jungle-clad limestone pillars rising from emerald waters, without the heavy boat traffic. 
 
 Because it remains slightly off the main tourist radar, Lan Ha feels far more intimate. You’ll pass floating fishing villages, sheltered lagoons, and pockets of sandy beaches tucked beneath sheer cliffs. 
 
 An overnight cruise is the best way to experience it. Spend your afternoon kayaking through sea caves and swimming in quiet coves, then head to the top deck at dusk as the karst peaks turn into silhouettes against the sunset. While a one-night cruise gives you a great taste of the bay, booking two nights lets you venture deeper into the archipelago’s uncrowded corners.
+
 
 ## 3. Hoi An: Step Inside a Lantern-Lit Trading Port
 
